@@ -824,6 +824,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 #### ⚡ Personal Assistants
 - **[Notion AI](https://notion.so/ai)** 💰 - AI-powered note-taking and organization
 - **[Remio](https://remio.ai/)** 🔄 - Local-first AI knowledge base for personal context retrieval
+- **[ReMynd](https://remyndai.com/)** 🔄 - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support
 - **[Todoist](https://todoist.com)** 🔄 - Task management with AI assistance
 - **[Motion](https://usemotion.com)** 💰 - AI calendar and task planner
 - **[Reclaim.ai](https://reclaim.ai)** 🔄 - AI calendar scheduling
